@@ -1,0 +1,33 @@
+# ============================================
+# DEPENDENCIAS PYTHON - ASISTENTE VISUAL HÁPTICO
+# ============================================
+# 
+# Instalación:
+# pip install -r requirements.txt
+# 
+# O instalación manual:
+# pip install opencv-python ultralytics pyserial numpy
+# ============================================
+
+# Visión por Computadora
+opencv-python>=4.8.0
+
+# Detección de Objetos (YOLO)
+ultralytics>=8.0.0
+
+# Comunicación Serial con Arduino
+pyserial>=3.5
+
+# Operaciones Matemáticas
+numpy>=1.24.0
+
+# ============================================
+# DEPENDENCIAS OPCIONALES (para optimización)
+# ============================================
+
+# GPU Support (NVIDIA)
+# torch>=2.0.0  # Descomenta si tienes GPU NVIDIA con CUDA
+
+# Herramientas de desarrollo
+# ipython>=8.0.0
+# jupyter>=1.0.0
